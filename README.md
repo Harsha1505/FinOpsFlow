@@ -5,3 +5,7 @@ Completed project setup, folder structure planning, and initial documentation fo
 ## Week 2 Progress Update - 18 Dec
 
 Started Week 2 tasks for FinOpsFlow project.
+
+## Progress Update - 20 Dec
+
+Worked on FinOpsFlow project tasks and updated documentation.
